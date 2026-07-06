@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions</title>
+</head>
+<body>
+  <header>
+    <h1>Admissions</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="about-university.html">About University</a> |
+      <a href="departments.html">Departments</a> |
+      <a href="faculty.html">Faculty</a> |
+      <a href="admissions.html">Admissions</a> |
+      <a href="courses.html">Courses</a> |
+      <a href="timetable.html">Time Table</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Admission Application Form</h2>
+      <form action="thank-you.html">
+        <p>
+          <label for="fullName">Full Name:</label><br>
+          <input type="text" id="fullName" name="fullName" required>
+        </p>
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+          <label for="phone">Phone Number:</label><br>
+          <input type="tel" id="phone" name="phone" required>
+        </p>
+        <p>
+          <label for="course">Course Interested In:</label><br>
+          <select id="course" name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="computer-science">Computer Science</option>
+            <option value="electrical-engineering">Electrical Engineering</option>
+            <option value="mathematics">Mechanical</option>
+            <option value="physics">Civil</option>
+            <option value="english">AIML</option>
+          </select>
+        </p>
+        <p>
+          <label>
+            <input type="checkbox" name="interested" required>
+            I am interested in admission at MITS University.
+          </label>
+        </p>
+        <p>
+          <button type="submit">Submit Admission</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 University Management Portal. All rights reserved.</p>
+    <p>Address: MITS University,Angallu,Kadiri Road</p>
+    <p>Email: mits@gmail.com | Contact: 123456789</p>
+  </footer>
+</body>
+</html>
